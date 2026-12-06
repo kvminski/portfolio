@@ -2,15 +2,9 @@
 
 My personal website and professional portfolio, designed to complement my CV and provide a more comprehensive overview of my professional experience, technical competencies, career interests, personal projects, and ongoing professional development.
 
-<<<<<<< HEAD
-**Live website:** [kvminski.github.io](https://kvminski.github.io/portfolio)
-
-- [English version](https://kvminski.github.io/portfolio)
-=======
 **Live website:** [kvminski.github.io/portfolio](https://kvminski.github.io/portfolio/)
 
 - [English version](https://kvminski.github.io/portfolio/)
->>>>>>> 4647c7b (Revise links to new portfolio URLs)
 - [Polish version](https://kvminski.github.io/portfolio/pl/)
 
 ## About the Project
