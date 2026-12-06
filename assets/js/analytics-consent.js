@@ -17,7 +17,7 @@
     } catch { return null; }
   }
   function load() {
-    if (loaded || blocked || read()?.choice !== "yes" || location.hostname !== "kvminski.github.io" || location.protocol !== "https:") return;
+    if (loaded || blocked || read()?.choice !== "yes" || location.hostname !== "kvminski.github.io/portfolio" || location.protocol !== "https:") return;
     loaded = true;
     const script = document.createElement("script");
     script.type = "module";
