@@ -2,10 +2,10 @@
 
 My personal website and professional portfolio, designed to complement my CV and provide a more comprehensive overview of my professional experience, technical competencies, career interests, personal projects, and ongoing professional development.
 
-**Live website:** [kvminski.github.io](https://kvminski.github.io/)
+**Live website:** [kvminski.github.io](https://kvminski.github.io/portfolio)
 
-- [English version](https://kvminski.github.io/)
-- [Polish version](https://kvminski.github.io/pl/)
+- [English version](https://kvminski.github.io/portfolio)
+- [Polish version](https://kvminski.github.io/portfolio/pl/)
 
 ## About the Project
 
@@ -74,7 +74,7 @@ The analytics integration follows a minimal-dependency approach:
 - External links use appropriate security and privacy attributes.
 - Fonts, icons, images, stylesheets, and custom navigation scripts are hosted locally.
 - Analytics is disabled by default and loaded only after consent on the production hostname. The choice is stored locally for 180 days and can be changed in the footer. Browser-level blocking is respected.
-- Privacy information is available in [English](https://kvminski.github.io/privacy/) and [Polish](https://kvminski.github.io/pl/privacy/). Analytics is not loaded on these pages or localhost.
+- Privacy information is available in [English](https://kvminski.github.io/portfolio/privacy/) and [Polish](https://kvminski.github.io/portfolio/pl/privacy/). Analytics is not loaded on these pages or localhost.
 
 Further information:
 
