@@ -415,21 +415,102 @@ body:has(.c-consent-panel:not([hidden])) {
     margin-bottom: 2rem;
 }
 
-/* Personal projects - multiple entries and links */
-.c-personal-project + .c-personal-project {
-  border-top: 1px solid #494a4a;
-  padding-top: 2rem;
+/* Personal projects - cards, screenshots and links */
+.c-project-card {
+  background: #323333;
+  border: 1px solid #404242;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  padding: 24px;
+}
+
+.c-project-card .c-project-note {
+  margin-bottom: 0;
+}
+
+.c-project-screenshot {
+  display: block;
+  margin: 0 0 1.2rem;
+  border: 1px solid #404242;
+  border-radius: 6px;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.c-project-screenshot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.c-project-screenshot:hover,
+.c-project-screenshot:focus-visible {
+  border-color: #e0a80d;
+}
+
+.c-project-screenshot:focus-visible {
+  outline: 2px solid #e0a80d;
+  outline-offset: 3px;
 }
 
 .c-project-links {
   display: flex;
-  flex-wrap: wrap;
-  gap: .5rem 1.5rem;
+  flex-direction: column;
+  gap: .6rem;
   list-style: none;
   margin: 0 0 1rem;
   padding: 0;
 }
 
+.c-project-links li {
+  margin: 0;
+  padding: 0;
+}
+
+.c-project-links li::before {
+  content: none;
+}
+
 .c-project-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
   overflow-wrap: anywhere;
+}
+
+.c-project-links a:focus-visible {
+  outline: 2px solid #e0a80d;
+  outline-offset: 2px;
+}
+
+.c-project-links__icon {
+  flex: 0 0 auto;
+  width: 18px;
+  font-size: 17px;
+  text-align: center;
+  color: #e0a80d;
+}
+
+.c-project-links__note {
+  display: block;
+  margin-left: 26px;
+  font-size: .8rem;
+  color: #858686;
+}
+
+.c-project-shared .c-project-shared__heading {
+  font-size: 1.2rem;
+  margin-bottom: .3rem;
+}
+
+.c-project-shared__subtitle {
+  font-size: .85rem;
+  color: #858686;
+}
+
+@media (max-width: 600px) {
+  .c-project-card {
+    padding: 16px;
+  }
 }
