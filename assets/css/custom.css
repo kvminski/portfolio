@@ -414,3 +414,22 @@ body:has(.c-consent-panel:not([hidden])) {
 .c-footer__contact {
     margin-bottom: 2rem;
 }
+
+/* Personal projects - multiple entries and links */
+.c-personal-project + .c-personal-project {
+  border-top: 1px solid #494a4a;
+  padding-top: 2rem;
+}
+
+.c-project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.5rem;
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+}
+
+.c-project-links a {
+  overflow-wrap: anywhere;
+}
